@@ -14,6 +14,7 @@ export default function ProductList() {
   if (error) return <p>{error}</p>;
 
   return (
+    
     <>
       <Header />
       <div className="product-grid">
