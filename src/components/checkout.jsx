@@ -19,6 +19,7 @@ export default function Checkout() {
   };
 
   return (
+    <>
     <div className="checkout-container">
       <h2 className="checkout-title">Checkout</h2>
 
@@ -61,5 +62,6 @@ export default function Checkout() {
         </div>
       </div>
     </div>
+    </>
   );
 }
