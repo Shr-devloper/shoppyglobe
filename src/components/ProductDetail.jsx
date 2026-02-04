@@ -20,6 +20,7 @@ export default function ProductDetail() {
   if (!product) return <p>Loading...</p>;
 
   return (
+    <>
     <div className="product-detail">
       <img src={product.thumbnail} alt={product.title} />
       <h2>{product.title}</h2>
@@ -30,5 +31,6 @@ export default function ProductDetail() {
         Add to Cart
       </button>
     </div>
+    </>
   );
 }
