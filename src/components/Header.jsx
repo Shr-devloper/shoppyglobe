@@ -6,7 +6,9 @@ export default function Header() {
   const cartItems = useSelector(state => state.cart.items);
   const dispatch = useDispatch();
 
+
   return (
+    <>
     <header className="header">
       <h2>ShoppyGlobe</h2>
 
@@ -21,5 +23,6 @@ export default function Header() {
         <Link to="/cart">Cart ({cartItems.length})</Link>
       </nav>
     </header>
+    </>
   );
 }
