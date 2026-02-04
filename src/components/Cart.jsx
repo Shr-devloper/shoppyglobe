@@ -9,7 +9,7 @@ export default function Cart() {
     return (
       <div>
         <h2>Your cart is empty</h2>
-        <Link to="/">Go Shopping</Link>
+        <Link to="/">Go  To Shopping</Link>
       </div>
     );
   }
